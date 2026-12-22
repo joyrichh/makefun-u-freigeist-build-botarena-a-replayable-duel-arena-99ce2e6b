@@ -13,8 +13,9 @@ measure exactly what a new bot version changed — on identical tasks.
 
 ## How to open
 
-No build step, no network. Open `game/index.html` in desktop Chrome (double-click
-works), or serve the folder: `npx serve game` / `python3 -m http.server -d game`.
+No build step, no network. Serve the folder with any static HTTP server and open
+it in desktop Chrome: `python3 -m http.server -d game` then http://localhost:8000
+(ES modules do not load from a double-clicked file:// page).
 
 Screenshot presets: `game/index.html?shot=arena|replay|leaderboard|compare&seed=N&step=K`
 
